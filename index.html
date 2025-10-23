@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="ml-6 fixed top-0 w-full bg-slate-200  h-14 z-40 flex justify-center align-middle ">
+        <label class=" relative block h-2/3 w-1/3 mt-2 ml-56 min-w-24">
+  <span class="sr-only">Search</span>
+  <span class="absolute inset-y-0 left-0 flex items-center pl-2">
+    <svg class=" h-5 w-5 fill-slate-300" viewBox="0 0 20 20"></svg>
+  </span>
+  <input class="placeholder:italic placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-l-md py-2 pl-9 pr-3 shadow-sm focus:outline-none focus:border-slate-800 focus:ring-slate-800 focus:ring-0 sm:text-sm" placeholder="Search for anything..." type="text" name="search"/>
+</label>
+<button class=" bg-black text-white rounded-r-full h-2/3 mt-2 hover:bg-slate-800 transition px-2.5 hidden md:block ">
+     <i class="fa-solid fa-magnifying-glass"></i></button>
+
+    <div class="flex   align-middle flex-row gap-20 md:gap-10 justify-end ml-0" >
+    <button class=" text-2xl my-2.5 bg-slate-800 px-1.5 bg-opacity-0 hover:bg-opacity-20 rounded-md  ">
+<i class="fa-regular fa-moon  hidden md:block "></i>
+</button>
+
+<button class=" mx-2 my-2.5 text-2xl sm:mr-64 bg-slate-800 px-1.5 bg-opacity-0 hover:bg-opacity-20 rounded-md inline-flex items-center pr-5  ">
+<i class="fa-regular fa-bell absolute"></i>
+<p class="relative rounded-full bg-red-600 p-1  -top-4 -right-3"></p>
+</button>
+</div>
+
+
+
+
+
+    </header>
+
+    <section class="bg-slate-100 w-full h-full mt-14 ">
+    
+            <div class="bg-slate-800 over h-full fixed top-0 z-50">
+                <h1 class="text-white whitespace-nowrap mr-20 ml-5 pt-7 text-2xl">Admin Panel</h1>
+                       <hr class="opacity-10 mt-5 ">  
+                <div class="text-slate-300 flex flex-col space-y-3 mt-5">
+                    
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-solid fa-table-columns mx-2 "></i>
+                        Dashboard
+                    </div>
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-solid fa-users mx-2"></i>
+                        Users
+                    </div>
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-solid fa-cart-shopping mx-2"></i>
+                        Orders
+                    </div>
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-solid fa-cube mx-2"></i>
+                        Products
+                    </div>
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-solid fa-chart-simple mx-2"></i>
+                        Analytics
+                    </div>
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-regular fa-file mx-2"></i>
+                        Reports
+                    </div>
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-solid fa-bell mx-2"></i>
+                        Notifications
+                    </div>
+                    <div class="cursor-default bg-slate-400 mx-5  text-lg py-3 rounded-md bg-opacity-0 hover:bg-opacity-10">
+                        <i class="fa-solid fa-sliders mx-2 "></i>
+                        Settings
+                    </div>
+                    <hr class="opacity-15 ">
+                    <div class="flex flex-row text-white pt-2 align-middle ml-5 gap-3 pb-2 ">
+                        <div class="bg-blue-600 px-2 pb-0 flex items-center rounded-full my-0.5 mx-0.5">JD</div>
+                        <div class="flex flex-col">
+                            <div class="">John Doe</div>
+                            <div class="text-xs text-slate-400">Admin</div>
+                        </div>
+                    </div>
+                </div>      
+            </div>
+        <div class="ml-60">
+        <h1 class="pt-10 ml-10"> <strong class="text-4xl  mb-2">Dashboard</strong><br> 
+            <span class="text-sm ">Welcome back! Here's what's happening with your store today.</span></h1>
+            <div class="flex flex-row gap-10 mt-10 flex-wrap justify-center align-middle">
+                <div class="bg-white  inline-flex p-5 rounded-2xl border border-slate-300  ">
+                <div class="flex flex-row" >
+                <div class="flex flex-col">
+            <div>
+                <p class="text-slate-600 text-lg mx-2">Total Revenue</p>
+            </div>
+            <div>
+                <p class="text-3xl my-2 text-center ">$45,231</p>
+            </div>
+            <div class="flex flex-row gap-2 mx-2">
+                <div class="flex flex-row gap-2 items-center" >
+                    <i class="fa-solid fa-arrow-trend-up text-green-500 text-xs"></i>
+                    <p class="text-green-500 text-sm flex align-middle justify-center">+20.1%</p>
+                </div>
+                <div>
+                    <p class="text-gray-600 text-sm align-middle justify-center">from last month</p>
+                </div>
+            </div>
+            </div>
+            <div>
+                <i class="fa-solid fa-dollar-sign bg-blue-600 py-1.5 px-2.5 rounded-xl flex align-middle justify-center mt-3 mr-3 ml-3 text-2xl text-blue-600 bg-opacity-20 "></i>
+            </div>
+            </div>
+            </div>
+
+            <div class="bg-white  inline-flex p-5 rounded-2xl border border-slate-300  ">
+                <div class="flex flex-row" >
+                <div class="flex flex-col">
+            <div>
+                <p class="text-slate-600 text-lg mx-2">Total Users</p>
+            </div>
+            <div>
+                <p class="text-3xl my-2 text-center ">2,350</p>
+            </div>
+            <div class="flex flex-row gap-2 mx-2">
+                <div class="flex flex-row gap-2 items-center" >
+                    <i class="fa-solid fa-arrow-trend-up text-green-500 text-xs"></i>
+                    <p class="text-green-500 text-sm flex align-middle justify-center">+15.3%</p>
+                </div>
+                <div>
+                    <p class="text-gray-600 text-sm align-middle justify-center">from last month</p>
+                </div>
+            </div>
+            </div>
+            <div>
+                <i class="fa-solid fa-users bg-blue-600 py-1.5 px-2.5 rounded-xl flex align-middle justify-center mt-3 mr-3 ml-3 text-2xl text-blue-600 bg-opacity-20 "></i>
+            </div>
+            </div>
+            </div>
+
+            <div class="bg-white  inline-flex p-5 rounded-2xl border border-slate-300  ">
+                <div class="flex flex-row" >
+                <div class="flex flex-col">
+            <div>
+                <p class="text-slate-600 text-lg mx-2">Total Orders</p>
+            </div>
+            <div>
+                
+                <p class="text-3xl my-2 text-center ">1,234</p>
+            </div>
+            <div class="flex flex-row gap-2 mx-2">
+                <div class="flex flex-row gap-2 items-center" >
+                    <i class="fa-solid fa-arrow-trend-down text-red-600 text-xs "></i>
+                    <p class="text-red-600 text-sm flex align-middle justify-center">-3.4%</p>
+                </div>
+                <div>
+                    <p class="text-gray-600 text-sm align-middle justify-center">from last month</p>
+                </div>
+            </div>
+            </div>
+            <div>
+                <i class="fa-solid fa-cart-shopping bg-blue-600 py-1.5 px-2.5 rounded-xl flex align-middle justify-center mt-3 mr-3 ml-3 text-2xl text-blue-600 bg-opacity-20 "></i>
+            </div>
+            </div>
+            </div>
+
+            <div class="bg-white  inline-flex p-5 rounded-2xl border border-slate-300  ">
+                <div class="flex flex-row" >
+                <div class="flex flex-col">
+            <div>
+                <p class="text-slate-600 text-lg mx-2 ">Total Products</p>
+            </div>
+            <div>
+                <p class="text-3xl my-2 text-center ">567</p>
+            </div>
+            <div class="flex flex-row gap-2 mx-2">
+                <div class="flex flex-row gap-2 items-center" >
+                    <i class="fa-solid fa-arrow-trend-up text-green-500 text-xs"></i>
+                    <p class="text-green-500 text-sm flex align-middle justify-center">+8.2%</p>
+                </div>
+                <div>
+                    <p class="text-gray-600 text-sm align-middle justify-center">from last month</p>
+                </div>
+            </div>
+            </div>
+            <div>
+                <i class="fa-solid fa-boxes-stacked bg-blue-600 py-1.5 px-2.5 rounded-xl flex align-middle justify-center mt-3 mr-3 ml-3 text-2xl text-blue-600 bg-opacity-20 "></i>
+            </div>
+            </div>
+            </div>
+
+
+            </div>
+            
+            <div class="inline-flex my-5" >
+                <div class="">
+                <p><strong >Recent Orders</strong><br><span>View and manage recent customer orders</span></p>
+                </div>
+            </div>
+
+           <style>
+  /* optional dark horizontal scrollbar */
+  .scrollbar-x::-webkit-scrollbar {
+    height: 8px;
+  }
+  .scrollbar-x::-webkit-scrollbar-thumb {
+    background-color: #555;
+    border-radius: 9999px;
+  }
+  .scrollbar-x::-webkit-scrollbar-track {
+    background-color: #ddd;
+    border-radius: 9999px;
+  }
+</style>
+
+          <div class="inline-flex flex-col align-middle justify-around text-center sm:flex-col md:flex-row ">
+           <div class="relative w-full max-w-3xl mx-auto bg-white rounded-2xl shadow-md border border-slate-300">
+            <div class="overflow-x-scroll overflow-y-scroll h-[400px] scrollbar-custom">
+  <table class="min-w-full whitespace-nowrap text-sm text-slate-700 inline-table">
+    <thead class="bg-slate-100 text-slate-800 uppercase text-xs font-semibold border-b">
+      <tr>
+        <th class="px-6 py-3 text-left">Order ID</th>
+        <th class="px-6 py-3 text-left">Customer</th>
+        <th class="px-6 py-3 text-left">Product</th>
+        <th class="px-6 py-3 text-left">Amount</th>
+        <th class="px-6 py-3 text-left">Status</th>
+        <th class="px-6 py-3 text-left">Date</th>
+        <th class="px-6 py-3 text-center">Actions</th>
+      </tr>
+    </thead>
+
+    <tbody class="divide-y divide-slate-200">
+      <tr class="hover:bg-slate-50">
+        <td class="px-6 py-3">ORD-001</td>
+        <td class="px-6 py-3">Alice Johnson</td>
+        <td class="px-6 py-3">Wireless Headphones</td>
+        <td class="px-6 py-3 font-medium">$299.00</td>
+        <td class="px-6 py-3 text-green-600 font-semibold">Completed</td>
+        <td class="px-6 py-3">2025-10-15</td>
+        <td class="px-6 py-3 text-center">
+          <button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>
+        </td>
+      </tr>
+
+      <tr class="hover:bg-slate-50">
+        <td class="px-6 py-3">ORD-002</td>
+        <td class="px-6 py-3">Bob Smith</td>
+        <td class="px-6 py-3">Smart Watch</td>
+        <td class="px-6 py-3 font-medium">$449.00</td>
+        <td class="px-6 py-3 text-yellow-600 font-semibold">Pending</td>
+        <td class="px-6 py-3">2025-10-16</td>
+        <td class="px-6 py-3 text-center">
+          <button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>
+        </td>
+      </tr>
+
+                    <tr class="hover:bg-slate-50">
+                        <td class="px-6 py-3">ORD-003</td>
+                        <td class="px-6 py-3">Carol White</td>
+                        <td class="px-6 py-3">Laptop Stand</td>
+                        <td class="px-6 py-3 font-medium">$89.00</td>
+                        <td class="px-6 py-3 text-green-600 font-semibold">completed</td>
+                        <td class="px-6 py-3">2025-10-17</td>
+                        <td>
+                            <button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>
+                        </td>
+                    </tr>
+
+                    <tr class="border border-slate-300">
+                        <td class="px-6 py-3">ORD-004</td>
+                        <td class="px-6 py-3">David Brown</td>
+                        <td class="px-6 py-3">Mechanical Keyboard</td>
+                        <td class="px-6 py-3 font-medium">$159.00</td>
+                        <td class="px-6 py-3 text-black bg-white rounded-xl mx-5 text-sm">processing</td>
+                        <td class="px-6 py-3">2025-10-18</td>
+                        <td>
+<button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>                        </td>
+                    </tr>
+
+                    <tr class="border border-slate-300">
+                        <td class="px-6 py-3">ORD-005</td>
+                        <td class="px-6 py-3">Emma Wilson</td>
+                        <td class="px-6 py-3">USB-C Hub</td>
+                        <td class="px-6 py-3 font-medium">$79.00</td>
+                        <td class="px-6 py-3 text-green-600 font-semibold">completed</td>
+                        <td class="px-6 py-3">2025-10-19</td>
+                        <td>
+<button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>                        </td>
+                    </tr>
+
+                    <tr class="border border-slate-300">
+                        <td class="px-6 py-3">ORD-006</td>
+                        <td class="px-6 py-3">Frank Davis</td>
+                        <td class="px-6 py-3">Wireless Mouse	</td>
+                        <td class="px-6 py-3 font-medium">$49.00</td>
+                        <td class="px-6 py-3 text-red-600  font-semibold">cancelled</td>
+                        <td class="px-6 py-3">2025-10-20</td>
+                        <td>
+<button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>                        </td>
+                    </tr>
+
+                    <tr class="border border-slate-300">
+                        <td class="px-6 py-3">ORD-007</td>
+                        <td class="px-6 py-3">Grace Lee</td>
+                        <td class="px-6 py-3">Monitor 27 inch</td>
+                        <td class="px-6 py-3 font-medium">$399.00</td>
+                        <td class="px-6 py-3 text-green-600 font-semibold">completed</td>
+                        <td class="px-6 py-3">2025-10-15</td>
+                        <td>
+<button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>                        </td>
+                    </tr>
+
+                    <tr class="border border-slate-300">
+                        <td class="px-6 py-3">ORD-008</td>
+                        <td class="px-6 py-3">Henry Taylor</td>
+                        <td class="px-6 py-3">Webcam HD</td>
+                        <td class="px-6 py-3 font-medium">$129.00</td>
+                        <td class="px-6 py-3 text-yellow-600 font-semibold">Pending</td>
+                        <td class="px-6 py-3">2025-10-22</td>
+                        <td>
+<button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-solid fa-location-pin"></i>
+          </button>                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+            </div>
+            
+            
+
+            
+            
+         <div class="inline-flex flex-col mx-5">
+
+            <div class="  flex-row  mt-10 bg-white  inline-flex p-5 rounded-2xl border border-slate-300 min-w-full ">
+                <div class="flex-col flex gap-3">
+                    <p class="flex ml-2 mb-3 text-lg">Recent Activity</p>
+                    <div class="flex flex-row gap-3 ">
+                        <div class="text-blue-600 py-2 px-3 rounded-full bg-blue-300 h-full">AJ</div>
+                        <div class="flex flex-col">
+                            <div>Alice Johnson placed an order</div>
+                            <div class="text-slate-400 text-sm">2 min ago</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-row gap-3 ">
+                        <div class="text-blue-600 py-2 px-3 rounded-full bg-blue-300 h-full">BS</div>
+                        <div class="flex flex-col">
+                            <div>Bob Smith updated profile</div>
+                            <div class="text-slate-400 text-sm">15 min ago</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-row gap-3 ">
+                        <div class="text-blue-600 py-2 px-2.5 rounded-full bg-blue-300 h-full">CW</div>
+                        <div class="flex flex-col">
+                            <div>Carol White left a review</div>
+                            <div class="text-slate-400 text-sm">1 hour ago</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-row gap-3 ">
+                        <div class="text-blue-600 py-2 px-3 rounded-full bg-blue-300 h-full">DB</div>
+                        <div class="flex flex-col">
+                            <div>David Brown subscribed</div>
+                            <div class="text-slate-400 text-sm">2 hours ago</div>
+                        </div>
+                    </div>
+                </div>
+            
+            </div>
+            
+             <div class="bg-white p-5 text-sm w-full  mt-5 inline-flex flex-col gap-4 p-5-5 rounded-2xl border border-slate-300 ">
+                <div class="flex text-lg mb-2">Quick Stats</div>
+                <div class="flex flex-col gap-2">
+                    <div class="flex flex-row justify-between">
+                    <span class="">Sales Target</span>
+                    <span>75%</span>
+                </div>
+             
+                <div class=" h-2 rounded-full ">
+                <div class="bg-blue-600 h-2 rounded-full" style="width: 75%" ></div>
+                </div>
+                </div>
+                
+                 <div class="flex flex-col gap-2">
+                    <div class="flex flex-row justify-between">
+                    <span class="">Customer Satisfaction</span>
+                    <span>92%</span>
+                </div>
+             
+                <div class="bg-gray-200 w-100% h-2 rounded-full ">
+                <div class="bg-green-500 h-2 rounded-full" style="width: 92%" ></div>
+                </div>
+                 </div>
+
+                <div class="flex flex-col gap-2">
+                    <div class="flex flex-row justify-between">
+                    <span class="">Inventory Status</span>
+                    <span>68%</span>
+                </div>
+             
+                <div class="bg-gray-200 w-100% h-2 rounded-full ">
+                <div class="bg-red-600 h-2 rounded-full" style="width: 68%" ></div>
+                </div>
+                </div>
+                
+                 
+                
+
+             </div>
+             </div>
+             
+
+        </div>
+        </div>
+            
+            
+     
+    </section>
+    
+</body>
+</html>
